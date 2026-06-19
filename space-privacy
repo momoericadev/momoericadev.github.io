@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy - SpaceX: Dual App & Clone</title>
+
+<style>
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    line-height: 1.8;
+    color: #333;
+    background-color: #ffffff;
+}
+
+h1{
+    color:#111;
+    border-bottom:2px solid #e5e5e5;
+    padding-bottom:10px;
+}
+
+h2{
+    margin-top:35px;
+    color:#222;
+}
+
+h3{
+    margin-top:20px;
+}
+
+ul{
+    padding-left:25px;
+}
+
+a{
+    color:#0066cc;
+}
+
+.last-updated{
+    color:#666;
+}
+
+.contact-box{
+    background:#f5f5f5;
+    padding:15px;
+    border-radius:8px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Privacy Policy</h1>
+
+<p><strong>App:</strong> SpaceX: Dual App & Clone</p>
+<p class="last-updated"><strong>Last Updated:</strong> June 18, 2026</p>
+
+<h2>1. Introduction</h2>
+
+<p>
+SpaceX: Dual App & Clone is developed and operated by M0M0, an independent developer.
+This Privacy Policy explains how information is collected, used, disclosed, and protected when you use the App.
+By using the App, you agree to the practices described in this Privacy Policy.
+</p>
+
+<h2>2. Information We Collect</h2>
+
+<h3>Information Collected Automatically</h3>
+
+<ul>
+<li>Device information (device model, operating system version, device language, unique device identifiers including Android Advertising ID).</li>
+<li>Usage data (features accessed, session duration, and interactions within the App).</li>
+<li>Log data (IP address, crash reports, error logs, timestamps).</li>
+<li>Installed application list, collected solely to provide app cloning functionality and display applications available for selection within the virtual environment.</li>
+</ul>
+
+<h3>Information Collected by Third-Party SDKs</h3>
+
+<ul>
+<li>Google AdMob.</li>
+<li>Google Play Services.</li>
+<li>Google Analytics for Firebase (if enabled).</li>
+</ul>
+
+<p>
+These third-party services may collect information according to their own privacy policies.
+</p>
+
+<h3>What We Do Not Collect</h3>
+
+<ul>
+<li>Usernames or passwords from cloned applications.</li>
+<li>Messages, chats, emails, or communication content.</li>
+<li>Photos, videos, documents, or files inside cloned applications.</li>
+<li>Payment information or banking data.</li>
+<li>Personal content processed by cloned applications.</li>
+</ul>
+
+<h2>3. How We Use Your Information</h2>
+
+<ul>
+<li>Provide and maintain app cloning functionality.</li>
+<li>Display advertisements through Google AdMob.</li>
+<li>Diagnose crashes and technical issues.</li>
+<li>Improve app performance and user experience.</li>
+<li>Comply with legal obligations.</li>
+</ul>
+
+<h2>4. Legal Basis for Processing (GDPR)</h2>
+
+<p>If you are located in the European Economic Area (EEA), we process data based on:</p>
+
+<ul>
+<li>Legitimate interests for operating, maintaining, and improving the App.</li>
+<li>User consent for advertising and analytics where required.</li>
+</ul>
+
+<p>
+You may withdraw consent at any time through your device settings.
+</p>
+
+<h2>5. How We Share Information</h2>
+
+<p>We do not sell personal information.</p>
+
+<p>Information may be shared with:</p>
+
+<ul>
+<li>Google AdMob and related Google services for advertising and analytics.</li>
+<li>Legal authorities when required by law.</li>
+<li>A successor owner in the event of a merger, acquisition, or transfer of the App.</li>
+</ul>
+
+<p>
+Google Privacy Policy:
+<a href="https://policies.google.com/privacy" target="_blank">
+https://policies.google.com/privacy
+</a>
+</p>
+
+<h2>6. Cookies and Tracking Technologies</h2>
+
+<p>
+The App itself does not use cookies.
+However, Google AdMob, Firebase, and Google Play Services may use device identifiers and tracking technologies to provide services and advertisements.
+</p>
+
+<p>
+To opt out of personalized advertising on Android:
+</p>
+
+<ul>
+<li>Settings → Google → Ads → Delete Advertising ID</li>
+</ul>
+
+<h2>7. Data Retention</h2>
+
+<ul>
+<li>Crash and log data may be retained for up to 12 months.</li>
+<li>Google may retain advertising and analytics data according to its own policies.</li>
+</ul>
+
+<h2>8. International Data Transfers</h2>
+
+<p>
+Information may be processed and stored in countries outside your country of residence, including the United States.
+Where required by law, appropriate safeguards such as Standard Contractual Clauses are used.
+</p>
+
+<h2>9. Your Rights</h2>
+
+<h3>All Users</h3>
+
+<ul>
+<li>Request access to personal information.</li>
+<li>Request deletion of personal information.</li>
+<li>Disable personalized advertising through device settings.</li>
+</ul>
+
+<h3>EEA Users (GDPR)</h3>
+
+<ul>
+<li>Access, correction, deletion, and restriction rights.</li>
+<li>Data portability rights.</li>
+<li>Right to withdraw consent.</li>
+<li>Right to lodge a complaint with a supervisory authority.</li>
+</ul>
+
+<h3>California Residents (CCPA/CPRA)</h3>
+
+<ul>
+<li>Right to know what information is collected.</li>
+<li>Right to request deletion.</li>
+<li>Right to opt out of the sale of personal information (we do not sell personal information).</li>
+</ul>
+
+<h2>10. Security</h2>
+
+<p>
+We implement commercially reasonable safeguards designed to protect information.
+However, no method of transmission or storage is completely secure.
+</p>
+
+<h2>11. Third-Party Services</h2>
+
+<p>
+The App may contain links to third-party websites or services.
+We are not responsible for the privacy practices of third parties.
+</p>
+
+<h2>12. Children's Privacy</h2>
+
+<p>
+The App is not intended for children under 13 years old, or under the minimum age required by local law.
+We do not knowingly collect personal information from children.
+If such information is discovered, it will be deleted promptly.
+</p>
+
+<h2>13. Changes to This Privacy Policy</h2>
+
+<p>
+We may update this Privacy Policy from time to time.
+Updates will be reflected by revising the "Last Updated" date.
+Continued use of the App after updates constitutes acceptance of the revised policy.
+</p>
+
+<h2>14. Contact Us</h2>
+
+<div class="contact-box">
+<p><strong>Developer:</strong> M0M0</p>
+<p><strong>Email:</strong> momoerica106453@gmail.com</p>
+</div>
+
+<h2>15. Virtual Environment and Cloned Applications</h2>
+
+<p>
+SpaceX: Dual App & Clone provides a virtualized environment that allows users to run cloned instances of supported applications.
+</p>
+
+<p>
+The App may access the list of installed applications solely to allow users to select applications available for cloning.
+</p>
+
+<p>
+The virtual environment operates locally on the user's device.
+We do not access, inspect, monitor, collect, copy, transmit, or store:
+</p>
+
+<ul>
+<li>Messages, chats, emails, or communications inside cloned apps.</li>
+<li>Usernames, passwords, authentication tokens, or account credentials.</li>
+<li>Photos, videos, documents, contacts, or personal files stored in cloned apps.</li>
+<li>Financial information, payment information, or banking data.</li>
+<li>User activities occurring within cloned applications.</li>
+</ul>
+
+<p>
+All information generated or processed by cloned applications remains governed by the privacy policies of those applications and their respective developers.
+</p>
+
+<p>
+SpaceX: Dual App & Clone acts solely as a virtualization platform and does not inspect user content processed by cloned applications.
+</p>
+
+<h2>16. Installed Applications Permission</h2>
+
+<p>
+The App may use QUERY_ALL_PACKAGES or equivalent application visibility permissions solely to identify installed applications that can be selected for cloning within the virtual environment.
+</p>
+
+<p>
+Information regarding installed applications is not sold, shared for advertising purposes, or used to create user profiles.
+It is used exclusively to provide the core functionality of the App.
+</p>
+
+</body>
+</html>
